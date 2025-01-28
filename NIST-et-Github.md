@@ -7,3 +7,5 @@
 | OS | ne n'avons pas accès aux informations concernant le système d'exploitation | ❌|
 | Virtualization | nous ne voyons pas la couche de virtualisation utilisée | ❌|
 | Hardware | nous ne savons pas quel materiel est mis en place et comment il est utilisé | ❌|
+
+Donc Github est un SaaS.
