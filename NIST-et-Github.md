@@ -1,7 +1,7 @@
 | modèles de service | observations | évaluation |
 |--------------------|--------------|------------|
 | Data & configurations| Envois de codes, de données, configurations de l'application | ✅ |
-| Application code| Il est possible de modifier certaine action et créé des script automatique directement dans le code source de github (sans l'interface graphique | ❌ |
+| Application code| Il est possible de modifier certaine action et créé des script automatique directement dans le code source de github (sans l'interface graphique | ✅ |
 | Scaling | nous ne pouvons pas modifer la puissance utilisée | ❌|
 | Runtime | nous ne pouvons pas connaitre le language et le serveur web utilisés | ❌|
 | OS | ne n'avons pas accès aux informations concernant le système d'exploitation | ❌|
