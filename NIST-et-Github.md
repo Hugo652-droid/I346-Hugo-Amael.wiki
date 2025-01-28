@@ -1,3 +1,3 @@
-**| modèles de service | observations | évaluation |**
-**|--------------------|--------------|------------|**
+| modèles de service | observations | évaluation |
+|--------------------|--------------|------------|
 | Data & configurations| 
