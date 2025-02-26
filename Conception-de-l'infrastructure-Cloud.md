@@ -7,4 +7,4 @@
 | Pool d'Adresse IP privée | Sous-réseau devopsteam05 | 10.0.5.0/24 |
 | Adresse IP privée | CLI_WIN | 10.0.5.1/24 |
 | Adresse IP privée | CLI_LIN | 10.0.5.2/24 |
-| NAT |
+|  |NAT|
