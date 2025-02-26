@@ -13,7 +13,8 @@
 
 ## Diagramme de l'infrastructure
 
-`cloud-architecture-diagram
+``` 
+cloud-architecture-diagram
 
 // Define groups and nodes
 Internet [icon: cloud]
@@ -39,7 +40,8 @@ VPC_SI-CMI2b [icon: aws-vpc] {
 Internet > IGW > SSH_SRV 
 SSH_SRV > Route_Table
 Route_Table > Cli_WIN, Cli_LIN
-Route_Table > NAT > IGW > Internet `
+Route_Table > NAT > IGW > Internet 
+```
 
 
 ![image](https://github.com/user-attachments/assets/b43d2cd6-7cee-4c5d-ad47-b7365032c474)
