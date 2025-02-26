@@ -1,3 +1,5 @@
+# Conception de l'infrastructure
+## Propriétés de l'infrastructure 
 | Element réseau | Machine consernée | Valeur |
 |----------------|-------------------|--------|
 | Adresse IP VCP | VPC | 10.0.0.0/16 |
@@ -8,3 +10,37 @@
 | Adresse IP privée | CLI_WIN | 10.0.5.1/24 |
 | Adresse IP privée | CLI_LIN | 10.0.5.2/24 |
 |  |NAT|
+
+## Diagramme de l'infrastructure
+
+`cloud-architecture-diagram
+
+// Define groups and nodes
+Internet [icon: cloud]
+
+VPC_SI-CMI2b [icon: aws-vpc] {
+  IGW [icon: aws-internet-gateway]
+
+  Main Server {
+    SSH_SRV [icon: aws-ec2]
+    NAT [icon: aws-nat-gateway]
+  }
+
+  Route_Table [icon: aws-route-table]
+
+  Subnet_Devopsteam05 [color: red] {
+    Cli_WIN [icon: aws-ec2]
+    Cli_LIN [icon: aws-ec2]
+  }
+}
+
+
+// Define connections
+Internet > IGW > SSH_SRV 
+SSH_SRV > Route_Table
+Route_Table > Cli_WIN, Cli_LIN
+Route_Table > NAT > IGW > Internet `
+
+
+![image](https://github.com/user-attachments/assets/b43d2cd6-7cee-4c5d-ad47-b7365032c474)
+
