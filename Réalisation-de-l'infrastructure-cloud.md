@@ -1,0 +1,43 @@
+## Lister le VPC
+
+Lister les VPC, ec2: Logiciel de virtualisation, region: eu-central-1 et output (sortie sous forme de tableau)
+```
+aws ec2 describe-vpcs\
+  --region eu-central-1\
+  --profile DEVOPSTEAM05\
+  --output table
+```
+Outupt:
+```
+-----------------------------------------------------------
+|                      DescribeVpcs                       |
++---------------------------------------------------------+
+||                         Vpcs                          ||
+|+----------------------+--------------------------------+|
+||  CidrBlock           |  10.0.0.0/16                   ||
+||  DhcpOptionsId       |  dopt-05854b009a610ac91        ||
+||  InstanceTenancy     |  default                       ||
+||  IsDefault           |  False                         ||
+||  OwnerId             |  709024702237                  ||
+||  State               |  available                     ||
+||  VpcId               |  vpc-0a22d771f16ae549d         ||
+|+----------------------+--------------------------------+|
+|||               BlockPublicAccessStates               |||
+||+------------------------------------------+----------+||
+|||  InternetGatewayBlockMode                |  off     |||
+||+------------------------------------------+----------+||
+|||               CidrBlockAssociationSet               |||
+||+----------------+------------------------------------+||
+|||  AssociationId |  vpc-cidr-assoc-0fad6e9a11ccae331  |||
+|||  CidrBlock     |  10.0.0.0/16                       |||
+||+----------------+------------------------------------+||
+||||                  CidrBlockState                   ||||
+|||+-------------------+-------------------------------+|||
+||||  State            |  associated                   ||||
+|||+-------------------+-------------------------------+|||
+|||                        Tags                         |||
+||+----------------------+------------------------------+||
+|||  Key                 |  Name                        |||
+|||  Value               |  vpc-i346                    |||
+||+----------------------+------------------------------+||
+```
