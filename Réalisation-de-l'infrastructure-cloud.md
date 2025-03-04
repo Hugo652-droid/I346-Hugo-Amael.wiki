@@ -49,4 +49,6 @@ Outupt:
 ```
 
 ## Lister les sous-réseaux
-
+```
+aws ec2 describe-subnets --region eu-central-1 --profile DEVOPSTEAM05 --output table
+```
