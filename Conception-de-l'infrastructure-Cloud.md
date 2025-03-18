@@ -8,8 +8,8 @@
 | subnet-10.0.5.0/28 | subnet-092ced6aa04603165 | eu-central-1c | 10.0.5.0/28 |
 | CLI_WIN | id-cli-win | eu-central-1c | 10.0.5.1/24 |
 | CLI_LIN | id-cli-lin | eu-central-1c | 10.0.5.2/24 |
-| SSH-SRV | eni-0e382f5c175b09ce2 | eu-central-1 | 52.59.181.213 |
-| NAT | eni-0e382f5c175b09ce2 | eu-central-1 | 52.59.181.213 |
+| SSH-SRV | i-09d3919ca6d27ab6b | eu-central-1 | 52.59.181.213 |
+| NAT | i-09d3919ca6d27ab6b | eu-central-1 | 52.59.181.213 |
 
 ## Puissance de calcul
 | Elements | Machine consernée | Valeur |
