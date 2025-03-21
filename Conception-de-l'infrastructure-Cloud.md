@@ -26,7 +26,8 @@
 
 ## Diagramme de l'infrastructure
 
-![image](https://github.com/user-attachments/assets/b10a68c9-d69f-4f06-9d8c-0f180bbc059b)
+![image](https://github.com/user-attachments/assets/ae877b19-68b1-4559-967b-753f9430a63e)
+
 
 
 
