@@ -21,8 +21,8 @@
 | Groupe de sécurité | CLI_WIN; CLI_LIN | DEVOPSTEAM05 |
 | Image ISO VM | CLI_WIN | AMI |
 | Image ISO VM | CLI_LIN | AMI |
-| Key pair | CLI_WIN | NON-DEFINI |
-| Key pair | CLI_LIN | NON-DEFINI |
+| Key pair | subnet-10.0.5.0/28 | KEY-I346-SUB-DEVOPSTEAM05 |
+| Key pair | SSH-SRV | KEY-I346-DMZ-DEVOPSTEAM05 |
 
 ## Diagramme de l'infrastructure
 
